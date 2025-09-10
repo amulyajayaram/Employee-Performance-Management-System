@@ -18,7 +18,12 @@ Built with **PHP, MySQL, HTML, CSS, JavaScript, Bootstrap, and XAMPP**, this sys
 ---
 
 ##  Project Structure
-
+├── src/ # PHP source code (backend & frontend logic)
+├── database/ # SQL scripts and phpMyAdmin setup
+├── screenshots/ # Output screenshots (UI pages, reports, etc.)
+├── docs/ # Project report & documentation
+├── requirements.txt # Dependencies
+└── README.md # Project overview
 
 ---
 
